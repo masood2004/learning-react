@@ -1,9 +1,13 @@
 import Card from "./Card";
+import Lists from "./Lists";
 import Student from "./Student";
+import UserGreeting from "./UserGreeting";
 
 function App() {
   return (
     <>
+      <Lists />
+
       {/* <Card />
       <Card />
       <Card />
@@ -13,8 +17,10 @@ function App() {
       <Card />
       <Card /> */}
 
-      <Student name="tehseen" age="21" isStudent={true} />
-      <Student />
+      {/* <Student name="tehseen" age="21" isStudent={true} />
+      <Student /> */}
+
+      {/* <UserGreeting isLogged={true} username="tehseen" /> */}
     </>
   );
 }
